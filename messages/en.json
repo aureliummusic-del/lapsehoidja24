@@ -1,0 +1,18 @@
+{
+  "app": {"name": "Babysitter24"},
+  "nav": {
+    "home": "Home",
+    "listings": "Listings",
+    "post": "Post Offer",
+    "admin": "Admin"
+  },
+  "intro": {
+    "title": "Find trusted babysitters near you – fast and easy.",
+    "subtitle": "Lapsehoidja24 – where care meets trust."
+  },
+  "lang": {
+    "estonian": "Estonian",
+    "english": "English",
+    "russian": "Russian"
+  }
+}

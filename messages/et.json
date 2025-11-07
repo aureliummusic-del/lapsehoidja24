@@ -1,0 +1,18 @@
+{
+  "app": {"name": "Lapsehoidja24"},
+  "nav": {
+    "home": "Avaleht",
+    "listings": "Kuulutused",
+    "post": "Lisa pakkumine",
+    "admin": "Admin"
+  },
+  "intro": {
+    "title": "Leia usaldusväärsed lapsehoidjad sinu lähedal – kiiresti ja lihtsalt.",
+    "subtitle": "Lapsehoidja24 – kus hool kohtab usaldust."
+  },
+  "lang": {
+    "estonian": "Eesti",
+    "english": "Inglise",
+    "russian": "Vene"
+  }
+}
